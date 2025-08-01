@@ -1,0 +1,230 @@
+/* لوحة التحكم */
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Cairo', sans-serif;
+}
+
+.dashboard h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.error-message {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* صناديق الإحصائيات */
+.statistics-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.statistics-box {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.statistics-box:hover {
+  transform: translateY(-5px);
+}
+
+.statistics-box h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #444;
+  font-size: 1.2rem;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #3498db;
+  margin: 1rem 0;
+}
+
+/* قائمة انتظار الرسائل */
+.queue-stats {
+  grid-column: span 2;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #3498db;
+  border-radius: 50%;
+  margin: 1rem auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.queue-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.queue-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.8rem;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.queue-stat.total {
+  grid-column: span 4;
+  background-color: #edf7ff;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 0.3rem;
+}
+
+.stat-value {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+.stat-value.active {
+  color: #2ecc71;
+}
+
+.stat-value.waiting {
+  color: #f39c12;
+}
+
+.stat-value.completed {
+  color: #3498db;
+}
+
+.stat-value.failed {
+  color: #e74c3c;
+}
+
+.clear-failed-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 0.6rem 1rem;
+  font-family: 'Cairo', sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 0.5rem;
+}
+
+.clear-failed-btn:hover {
+  background-color: #c0392b;
+}
+
+.clear-failed-btn:disabled {
+  background-color: #e0e0e0;
+  cursor: not-allowed;
+}
+
+/* بطاقات التنقل */
+.navigation-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.nav-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.nav-card h3 {
+  margin: 1rem 0 0.5rem;
+  color: #333;
+}
+
+.nav-card p {
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.nav-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #3498db;
+}
+
+/* التكيف مع الشاشات الصغيرة */
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 1rem;
+  }
+  
+  .statistics-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .queue-stats {
+    grid-column: span 1;
+  }
+  
+  .queue-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .queue-stat.total {
+    grid-column: span 2;
+  }
+}
+
+/* إضافة تنسيقات لقسم إحصائيات التسويق */
+.marketing-stats-section {
+  margin: 20px 0 30px;
+}
+
+/* تحسين مظهر OptedInCustomers في Dashboard */
+.marketing-stats-section .opted-in-customers-container {
+  max-width: 100%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+} 

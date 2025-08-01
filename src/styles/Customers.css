@@ -1,0 +1,169 @@
+.facebook-labels-modal {
+  max-width: 600px;
+  width: 90%;
+}
+
+.associate-label-modal {
+  max-width: 500px;
+  width: 90%;
+}
+
+.create-label-form {
+  margin: 15px 0;
+  background: rgba(0, 0, 0, 0.05);
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.create-label-form h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #444;
+}
+
+.associate-label-form {
+  margin: 15px 0;
+}
+
+.associate-label-form p {
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.form-group {
+  display: flex;
+  gap: 10px;
+}
+
+.form-group input,
+.form-group select {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: var(--primary-color);
+  outline: none;
+}
+
+.btn-create-label,
+.btn-associate-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.btn-create-label:hover,
+.btn-associate-label:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-create-label:disabled,
+.btn-associate-label:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.no-labels-warning {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #fff3cd;
+  border: 1px solid #ffeeba;
+  color: #856404;
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.success-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  color: #155724;
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin: 10px 0;
+}
+
+.info-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #d1ecf1;
+  border: 1px solid #bee5eb;
+  color: #0c5460;
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin: 10px 0;
+  font-size: 0.9rem;
+}
+
+.label-action {
+  color: #6c5ce7;
+}
+
+.label-action:hover {
+  background-color: rgba(108, 92, 231, 0.1);
+}
+
+/* Label Filter Styles */
+.label-filter {
+  margin-right: 12px;
+}
+
+.table-actions {
+  display: flex;
+  align-items: center;
+}
+
+/* Customer Labels Styles */
+.customer-labels {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.labels-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.label-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background-color: #6c5ce7;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.no-label {
+  color: var(--gray-400);
+  font-size: 0.75rem;
+  font-style: italic;
+} 

@@ -1,0 +1,85 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Testing
+coverage
+
+# Production
+dist
+dist-ssr
+build
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Cache
+.cache
+*.cache
+*.pack
+*.pack.old
+
+# Large files
+*.tar.gz
+*.zip
+*.rar
+*.7z
+*.mp4
+*.mov
+*.avi
+*.wmv
+*.flv
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.flac
+*.pdf
+*.psd
+*.ai
+*.eps
+*.tif
+*.tiff
+*.bmp
+*.gif
+*.ico
+*.svg
+*.webp
+*.heic
+*.heif
+*.raw
+*.cr2
+*.nef
+*.dng
+*.arw
+*.orf
+*.srw
+*.jpeg
+*.jpg
+*.png
